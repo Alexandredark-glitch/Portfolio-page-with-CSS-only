@@ -1,0 +1,358 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+    --header-back-color: linear-gradient(to right, #ff8177 0%, #ff867a 0%, #ff8c7f 21%, #f99185 52%, #cf556c 78%, #b12a5b 100%);
+    --header-text-color: linear-gradient(120deg, #fdfbfb 0%, #ebedee 100%);
+    --welcome-back-color: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    --moving-text-color-first: linear-gradient(to top, #09203f 0%, #537895 100%);
+    --moving-text-color-second: linear-gradient(to top, #09203f 0%, #537895 100%);
+    --GV:   linear-gradient(to right, #0fd850 0%,  #0fd850 100%);
+    --TED: linear-gradient(to top, #f77062 0%, #fe5196 100%);
+    --ProZ: linear-gradient(to right, #16a085 0%, #f4d03f 100%);
+}
+
+
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+html {
+    font-size: 18px;
+    max-width: 1200px;
+    margin-inline: auto;
+    overflow-x: hidden;
+}
+img {
+    max-width: 100%;
+    display: block;
+    height: auto;
+}
+a, span {
+    text-decoration: none;
+    color: inherit;
+    display: inline-block;
+}
+body {
+    font-family: 'Tahoma','Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+
+header {
+    background: var(--header-back-color);
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    overflow-x: hidden;
+    z-index: 2;
+}
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    padding: 1rem;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+   text-wrap: balance;
+   flex-wrap: wrap;
+   margin-block: 0 1rem;
+}
+header ul li  {
+    font-weight: 600;
+    background: var(--header-text-color);
+    color: transparent;
+    background-clip: text;
+}
+
+.welcome {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: var(--welcome-back-color);
+    min-height: 100dvh;
+    min-width: 100dvw;
+    text-align: center;
+}
+article h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+article h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+article p {
+    display: inline;
+    font-size: 2rem;
+    text-decoration: underline;
+    font-weight: 800;
+    background:var(--header-back-color);
+    background-clip: text;
+    color: transparent;
+}
+
+.role span::after {
+  content: "";
+  animation: changeText 8s ease-in-out infinite;
+  
+}
+
+
+
+@keyframes changeText {
+  0%, 40% {
+    content: "HTML and CSS Web developer";
+    background-image: var(--moving-text-color-first);
+    background-blend-mode: multiply,multiply;
+    background-clip: text;
+    color: transparent;
+  }
+  40%, 70% {
+    content: "English Teacher";
+    background-image: var(--moving-text-color-first);
+    background-blend-mode: multiply,multiply;
+    background-clip: text;
+    color: transparent;
+  }
+  70%, 100% {
+    content: "English to French translator";
+    background-image: var(--moving-text-color-second);
+    background-clip: text;
+    color: transparent;
+  }
+}
+
+.illusion::after {
+   content:"";
+   animation: company 8s ease-in-out infinite;
+   transition: all 0.8s ease-in-out;
+}
+@keyframes company {
+    0%, 40% {
+        content: "Global Voices";
+        background-image: var(--GV);
+        background-clip: text;
+        color: transparent;
+    }
+    40%, 70% {
+         content: "TED";
+        background-image: var(--TED);
+        background-clip: text;
+        color: transparent;
+    }
+    70%, 100% {
+        content: "ProZ Pro bono, ...";
+        background-image: var(--ProZ);
+        background-clip: text;
+        color: transparent;
+    }
+       
+    
+
+}
+
+.griding h2 {
+    text-align: center;
+    background: var(--moving-text-color-first);
+    text-transform: uppercase;
+    background: linear-gradient(120deg, #fdfbfb 0%, #ebedee 100%);
+    color: transparent;
+    background-clip: text;
+    border-block-end: 2px solid whitesmoke;
+    color: whitesmoke;
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 1.5rem;
+    white-space: now-wrap;
+    
+}
+.griding{
+    background: linear-gradient(to top, #09203f 0%, #537895 100%);
+    display: grid;
+    grid-auto-columns: 1fr;
+    place-items: center;
+    grid-template-areas: 
+    "box-1 box-1 box-1"
+    "box-2 box-3 box-4"
+    "box-5 box-6 box-7"
+    "box-8 box-8 box-8";
+    gap: 2rem;
+   padding-block: 2rem;
+}
+.griding img {
+    aspect-ratio: 16/9;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin-bottom: 2rem;
+    object-fit: cover;
+   
+    
+}
+
+.box-1 {
+    grid-area: box-1;
+}
+.box-2 {
+    grid-area: box-2;
+}
+.box-3 {
+    grid-area: box-3;
+}
+.box-4 {
+    grid-area: box-4;
+}
+.box-5 {
+    grid-area: box-5;
+}
+.box-6 {
+    grid-area: box-6;
+}
+.box-7 {
+    grid-area: box-7;
+}
+.box-8 {
+    grid-area: box-8;
+}
+.griding h3 {
+    text-align: center;
+    margin-block-start: -2rem;
+    background: var(--header-back-color);
+    border-radius: 10px;
+    font-size: 1.2rem;
+    background-size: 400% 400%; 
+    animation: gradient-animation 15s ease infinite;
+
+}
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%; /* Start position */
+  }
+  50% {
+    background-position: 100% 50%; /* Middle position */
+  }
+  100% {
+    background-position: 0% 50%; /* Return to start for a seamless loop */
+  }
+}
+
+.box-8 h3 {
+    padding: 0.5rem;
+    margin-block-start: 0;
+}
+.box-8 h3::after {
+    content:' >';
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+.last_one {
+    background: var( --welcome-back-color);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+}
+.last_one .icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+}
+.last_one h2 {
+    font-size: 3rem;
+    font-family: 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.last_one h3 {
+    margin-block-start: -1.5rem;
+    font-size: 1rem;
+    font-family: 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.icons {
+    font-size: 1.5rem;
+    margin-block: 1rem;
+    background: var(--TED);
+    background-clip: text;
+    color: transparent;
+}
+footer {
+    background: var(--moving-text-color-first);
+    text-align: center;
+    color: whitesmoke;
+}
+a {
+    transition: all 0.7s ease-in-out;
+}
+ nav a:hover{
+color: black;
+
+}
+.icons a:hover {
+    color: black;
+
+}
+
+.griding a {
+    position: relative;
+}
+.griding a::after,
+.griding a::before {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(to right, #ff0000, #00ffff);
+  bottom: -5px;
+  left: 0;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.4s ease-out;
+  z-index: 0;
+}
+
+.griding a::before {
+  top: -5px;
+  transform-origin: left;
+}
+
+.griding a:hover::after,
+.griding a:hover::before {
+  transform: scaleX(1);
+}
+
+@media (max-width:900px) {
+    .griding h3{
+        font-size: 1rem;
+    }
+
+}
+@media (max-width: 768px) {
+  .griding {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "box-1"
+      "box-2"
+      "box-3"
+      "box-4"
+      "box-5"
+      "box-6"
+      "box-7"
+      "box-8";
+    padding-block: 3rem;
+  }
+  .griding h3 {
+    font-size: 1.2rem;
+  }
+  .griding img {
+    min-width: 600px;
+  }
+}
