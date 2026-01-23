@@ -21,7 +21,11 @@
 }
 html {
     font-size: 18px;
-    max-width: 1200px;
+   
+}
+
+.wrapper {
+     max-width: 1200px;
     margin-inline: auto;
     overflow-x: hidden;
 }
