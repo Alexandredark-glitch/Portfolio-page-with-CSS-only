@@ -25,11 +25,10 @@ html {
     font-family: var(--font);
     font-size: 18px;
    
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
 }
+
 .wrapper {
- max-width: 1200px;
+     max-width: 1200px;
     margin-inline: auto;
     overflow-x: hidden;
 }
